@@ -1,0 +1,5 @@
+# 以 # 开头的整行是说明文字，不会进入生成脚本
+pwd
+uname -a
+printf 'Hello from the generated script.\n'
+printf 'A # inside a command is preserved.\n'

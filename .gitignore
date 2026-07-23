@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+config/script_config.csv
+output/*
+!output/.gitkeep
+*.log
+*.tmp
